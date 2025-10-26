@@ -1,59 +1,153 @@
-<!doctype html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About — Sadiya Khan</title>
-<link rel="stylesheet" href="css/style.css">
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Your Name</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-<header class="site-header">
-<div class="container nav-wrap">
-<a class="brand" href="index.html">Sadiya Khan</a>
-<button class="nav-toggle" aria-label="Toggle navigation">☰</button>
-<nav class="site-nav">
-<a href="index.html">Home</a>
-<a href="about.html">About</a>
-<a href="resume.html">Resume</a>
-<a href="projects.html">Projects</a>
-<a href="contact.html">Contact</a>
-</nav>
-</div>
-</header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">YourName</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
 
+    <section class="about-section">
+        <div class="container">
+            <h1 class="section-title">About Me</h1>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/400" alt="Your Name">
+                </div>
+                <div class="about-text">
+                    <h2>I'm a <span class="highlight">Creative Developer</span></h2>
+                    <p>With over 5 years of experience in web development, I specialize in creating beautiful, functional, and user-friendly websites and applications. My passion lies in solving complex problems and bringing creative ideas to life through code.</p>
+                    <p>I believe in continuous learning and staying updated with the latest technologies. When I'm not coding, you can find me exploring new design trends, contributing to open-source projects, or enjoying a good cup of coffee.</p>
+                    
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value">Your Full Name</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">your.email@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Phone:</span>
+                            <span class="info-value">+1 (123) 456-7890</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value">City, Country</span>
+                        </div>
+                    </div>
 
-<main class="container">
-<section class="bio">
-<h1>About me</h1>
-<p>Hello — I'm <strong>Sadiya Khan</strong>, a 2nd-year Computer Science engineering student from India. I build backend systems, web apps, and student-facing educational tools. I care deeply about creating tech that helps communities — especially tools for stray-animal welfare and accessible learning.</p>
+                    <div class="tab-container">
+                        <div class="tab-buttons">
+                            <button class="tab-btn active" data-tab="skills">Skills</button>
+                            <button class="tab-btn" data-tab="experience">Experience</button>
+                            <button class="tab-btn" data-tab="education">Education</button>
+                        </div>
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="skills">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span>HTML/CSS</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span>JavaScript</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span>React.js</span>
+                                        <span>80%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="80"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span>Node.js</span>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-progress="75"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="experience">
+                                <div class="timeline-item">
+                                    <h3>Senior Web Developer</h3>
+                                    <span class="timeline-date">2022 - Present</span>
+                                    <p class="timeline-company">Tech Company Inc.</p>
+                                    <p>Leading development of responsive web applications and mentoring junior developers.</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h3>Full Stack Developer</h3>
+                                    <span class="timeline-date">2020 - 2022</span>
+                                    <p class="timeline-company">Digital Agency Ltd.</p>
+                                    <p>Developed and maintained client websites using modern web technologies.</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h3>Junior Developer</h3>
+                                    <span class="timeline-date">2018 - 2020</span>
+                                    <p class="timeline-company">StartUp Solutions</p>
+                                    <p>Assisted in building web applications and learning best practices.</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="education">
+                                <div class="timeline-item">
+                                    <h3>Master's in Computer Science</h3>
+                                    <span class="timeline-date">2016 - 2018</span>
+                                    <p class="timeline-company">University Name</p>
+                                    <p>Specialized in Web Technologies and Software Engineering.</p>
+                                </div>
+                                <div class="timeline-item">
+                                    <h3>Bachelor's in Information Technology</h3>
+                                    <span class="timeline-date">2012 - 2016</span>
+                                    <p class="timeline-company">University Name</p>
+                                    <p>Foundation in programming, databases, and system design.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <button id="scroll-top" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
-<h2>Interests & values</h2>
-<ul>
-<li>Social-impact tech: humane and scalable solutions</li>
-<li>Backend architecture, distributed systems, and scalability</li>
-<li>Designing simple UX for complex problems</li>
-</ul>
-
-
-<h2>Quick facts</h2>
-<dl>
-<dt>Education</dt>
-<dd>B.E. Computer Science — (current)</dd>
-<dt>Location</dt>
-<dd>Bengaluru, India</dd>
-<dt>Contact</dt>
-<dd><a href="mailto:sadiya.khan@example.com">sadiya.khan@example.com</a></dd>
-</dl>
-</section>
-</main>
-
-
-<footer class="site-footer">
-<div class="container">
-<p>© <span id="year2"></span> Sadiya Khan</p>
-</div>
-</footer>
-<script src="js/main.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

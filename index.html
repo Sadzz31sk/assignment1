@@ -1,23 +1,75 @@
-<!doctype html>
-<h3>Skills</h3>
-<p>Java, JavaScript, Node.js, Express, FastAPI, React (basic), SQL, Git, Docker.</p>
-</div>
-<div class="col card">
-<h3>Impact</h3>
-<p>Building tools to help stray animals and student-friendly learning tools.</p>
-</div>
-</div>
-</section>
-</main>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">YourName</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
 
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="typing-text">Hi, I'm <span class="highlight">Your Name</span></h1>
+            <p class="subtitle">Web Developer | Designer | Problem Solver</p>
+            <div class="cta-buttons">
+                <a href="resume.html" class="btn btn-primary">View Resume</a>
+                <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-circle"></div>
+        </div>
+    </section>
 
-<footer class="site-footer">
-<div class="container">
-<p>© <span id="year"></span> Sadiya Khan · <a href="contact.html">Contact</a></p>
-</div>
-</footer>
+    <section class="quick-stats">
+        <div class="container">
+            <div class="stat-item">
+                <i class="fas fa-code"></i>
+                <h3 class="counter" data-target="50">0</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <h3 class="counter" data-target="30">0</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-award"></i>
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Awards Won</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-coffee"></i>
+                <h3 class="counter" data-target="1000">0</h3>
+                <p>Cups of Coffee</p>
+            </div>
+        </div>
+    </section>
 
+    <button id="scroll-top" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
-<script src="js/main.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

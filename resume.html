@@ -1,65 +1,199 @@
-<!doctype html>
-</nav>
-</div>
-</header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Your Name</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">YourName</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="resume.html" class="active">Resume</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
 
+    <section class="resume-section">
+        <div class="container">
+            <div class="resume-header">
+                <h1 class="section-title">Resume</h1>
+                <button class="btn btn-primary download-btn">
+                    <i class="fas fa-download"></i> Download PDF
+                </button>
+            </div>
 
-<main class="container resume">
-<div class="resume-grid">
-<section class="left">
-<img class="profile-small" src="assets/profile.jpg" alt="Sadiya">
-<h2>Contact</h2>
-<p>Email: <a href="mailto:sadiya.khan@example.com">sadiya.khan@example.com</a></p>
-<p>Phone: +91 98765 43210</p>
-<h3>Skills</h3>
-<ul>
-<li>Java, JavaScript (ES6+)</li>
-<li>Node.js, Express, FastAPI</li>
-<li>SQL, MongoDB, REST APIs</li>
-<li>Git, Docker, Linux</li>
-</ul>
-</section>
+            <div class="resume-content">
+                <div class="resume-sidebar">
+                    <div class="resume-block">
+                        <h3><i class="fas fa-user"></i> Personal Info</h3>
+                        <ul class="info-list">
+                            <li><strong>Name:</strong> Your Full Name</li>
+                            <li><strong>Email:</strong> your.email@example.com</li>
+                            <li><strong>Phone:</strong> +1 (123) 456-7890</li>
+                            <li><strong>Location:</strong> City, Country</li>
+                            <li><strong>Website:</strong> www.yourwebsite.com</li>
+                        </ul>
+                    </div>
 
+                    <div class="resume-block">
+                        <h3><i class="fas fa-cog"></i> Technical Skills</h3>
+                        <ul class="skills-list">
+                            <li>HTML5 & CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>React.js & Vue.js</li>
+                            <li>Node.js & Express</li>
+                            <li>MongoDB & MySQL</li>
+                            <li>Git & GitHub</li>
+                            <li>Responsive Design</li>
+                            <li>RESTful APIs</li>
+                        </ul>
+                    </div>
 
-<section class="right">
-<h1>Sadiya Khan</h1>
-<p class="muted">Aspiring MS applicant · Backend & Web developer · Social-impact projects</p>
+                    <div class="resume-block">
+                        <h3><i class="fas fa-language"></i> Languages</h3>
+                        <ul class="language-list">
+                            <li>English - Native</li>
+                            <li>Spanish - Fluent</li>
+                            <li>French - Intermediate</li>
+                        </ul>
+                    </div>
 
+                    <div class="resume-block">
+                        <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                        <ul class="cert-list">
+                            <li>AWS Certified Developer</li>
+                            <li>Google Mobile Web Specialist</li>
+                            <li>Microsoft Certified: Azure Developer</li>
+                        </ul>
+                    </div>
+                </div>
 
-<h2>Education</h2>
-<p><strong>B.E. Computer Science</strong> — Current (expected graduation: 2026)</p>
+                <div class="resume-main">
+                    <div class="resume-block">
+                        <h2><i class="fas fa-briefcase"></i> Work Experience</h2>
+                        <div class="experience-item">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>Senior Web Developer</h3>
+                                    <p class="company">Tech Company Inc. | City, Country</p>
+                                </div>
+                                <span class="date">Jan 2022 - Present</span>
+                            </div>
+                            <ul class="responsibilities">
+                                <li>Led development of responsive web applications serving 100K+ users</li>
+                                <li>Implemented modern JavaScript frameworks (React, Vue.js) for enhanced user experiences</li>
+                                <li>Mentored team of 5 junior developers and conducted code reviews</li>
+                                <li>Optimized application performance resulting in 40% faster load times</li>
+                                <li>Collaborated with UX/UI designers to create intuitive interfaces</li>
+                            </ul>
+                        </div>
 
+                        <div class="experience-item">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>Full Stack Developer</h3>
+                                    <p class="company">Digital Agency Ltd. | City, Country</p>
+                                </div>
+                                <span class="date">Mar 2020 - Dec 2021</span>
+                            </div>
+                            <ul class="responsibilities">
+                                <li>Developed and maintained 20+ client websites using HTML, CSS, JavaScript</li>
+                                <li>Built RESTful APIs using Node.js and Express framework</li>
+                                <li>Integrated third-party services and payment gateways</li>
+                                <li>Implemented responsive designs for mobile-first approach</li>
+                                <li>Conducted website performance audits and SEO optimization</li>
+                            </ul>
+                        </div>
 
-<h2>Experience & Projects</h2>
-<h3>Stray Animal Reporting Platform (Personal)</h3>
-<p>Designed and built a full-stack reporting system to let users report stray animals and find nearby shelters. Implemented realtime updates, searchable shelters, and adoption listings.</p>
+                        <div class="experience-item">
+                            <div class="exp-header">
+                                <div>
+                                    <h3>Junior Developer</h3>
+                                    <p class="company">StartUp Solutions | City, Country</p>
+                                </div>
+                                <span class="date">Jun 2018 - Feb 2020</span>
+                            </div>
+                            <ul class="responsibilities">
+                                <li>Assisted in building web applications using modern frameworks</li>
+                                <li>Fixed bugs and implemented new features based on client feedback</li>
+                                <li>Participated in agile development processes and daily standups</li>
+                                <li>Wrote clean, maintainable code following best practices</li>
+                            </ul>
+                        </div>
+                    </div>
 
+                    <div class="resume-block">
+                        <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+                        <div class="education-item">
+                            <div class="edu-header">
+                                <div>
+                                    <h3>Master of Science in Computer Science</h3>
+                                    <p class="school">University Name | City, Country</p>
+                                </div>
+                                <span class="date">2016 - 2018</span>
+                            </div>
+                            <p>Specialized in Web Technologies and Software Engineering. GPA: 3.8/4.0</p>
+                        </div>
 
-<h3>DocOnTime — Appointment System (Prototype)</h3>
-<p>UI/UX and branding created; planning backend with Django for secure scheduling and patient data handling.</p>
+                        <div class="education-item">
+                            <div class="edu-header">
+                                <div>
+                                    <h3>Bachelor of Science in Information Technology</h3>
+                                    <p class="school">University Name | City, Country</p>
+                                </div>
+                                <span class="date">2012 - 2016</span>
+                            </div>
+                            <p>Foundation in programming, databases, and system design. GPA: 3.7/4.0</p>
+                        </div>
+                    </div>
 
+                    <div class="resume-block">
+                        <h2><i class="fas fa-project-diagram"></i> Key Projects</h2>
+                        <div class="project-item">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Built a full-stack e-commerce solution with React, Node.js, and MongoDB. Features include user authentication, payment processing, and admin dashboard.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                                <span>Stripe API</span>
+                            </div>
+                        </div>
 
-<h2>Achievements</h2>
-<ul>
-<li>Accepted into campus coding competitions and hackathons</li>
-<li>Multiple high-impact personal projects demonstrating backend design</li>
-</ul>
+                        <div class="project-item">
+                            <h3>Real-Time Chat Application</h3>
+                            <p>Developed a real-time messaging app using WebSocket technology, featuring group chats, file sharing, and push notifications.</p>
+                            <div class="project-tags">
+                                <span>Socket.io</span>
+                                <span>Express</span>
+                                <span>PostgreSQL</span>
+                                <span>Redis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <button id="scroll-top" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
-<p class="download-row">
-<a class="btn" href="assets/resume.pdf" download>Download PDF</a>
-<a class="btn ghost" href="contact.html">Hire / Contact</a>
-</p>
-</section>
-</div>
-</main>
-
-
-<footer class="site-footer">
-<div class="container">
-<p>© <span id="year3"></span> Sadiya Khan</p>
-</div>
-</footer>
-<script src="js/main.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

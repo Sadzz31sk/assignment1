@@ -1,55 +1,88 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contact — Sadiya Khan</title>
-<link rel="stylesheet" href="css/style.css">
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Your Name</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-<header class="site-header">
-<div class="container nav-wrap">
-<a class="brand" href="index.html">Sadiya Khan</a>
-<button class="nav-toggle" aria-label="Toggle navigation">☰</button>
-<nav class="site-nav">
-<a href="index.html">Home</a>
-<a href="about.html">About</a>
-<a href="resume.html">Resume</a>
-<a href="projects.html">Projects</a>
-<a href="contact.html">Contact</a>
-</nav>
-</div>
-</header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">YourName</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
 
+    <section class="contact-section">
+        <div class="container">
+            <h1 class="section-title">Get In Touch</h1>
+            <p class="section-subtitle">Have a project in mind? Let's work together!</p>
 
-<main class="container">
-<h1>Contact</h1>
-<p>If you'd like to reach out for internships, collaborations or to adopt a project — send a message below.</p>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-box">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>City, Country<br>Postal Code</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>your.email@example.com</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>+1 (123) 456-7890</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
 
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div id="form-message" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<form id="contactForm" class="contact-form" action="https://example.com/submit" method="POST">
-<label>Name<input type="text" name="name" required></label>
-<label>Email<input type="email" name="email" required></label>
-<label>Message<textarea name="message" rows="6" required></textarea></label>
-<p class="muted">This example form uses a placeholder action. Replace with your server endpoint or use Formspree / Netlify Forms.</p>
-<button class="btn" type="submit">Send message</button>
-</form>
+    <button id="scroll-top" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
-
-<section class="social">
-<h3>Elsewhere</h3>
-<p>
-<a href="#">LinkedIn</a> · <a href="#">GitHub</a> · <a href="mailto:sadiya.khan@example.com">Email</a>
-</p>
-</section>
-</main>
-
-
-<footer class="site-footer">
-<div class="container">
-<p>© <span id="year5"></span> Sadiya Khan</p>
-</div>
-</footer>
-<script src="js/main.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
